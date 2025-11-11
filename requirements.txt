@@ -1,0 +1,9 @@
+web3==6.10.0
+pandas==2.2.2
+requests==2.31.0
+scikit-learn==1.4.2
+beautifulsoup4==4.12.3
+pyyaml==6.0.1
+python-dotenv==1.0.1
+python-telegram-bot==20.4
+matplotlib==3.7.2
